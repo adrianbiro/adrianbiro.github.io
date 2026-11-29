@@ -120,6 +120,7 @@ The foundations remain familiar because the attacker still depends on reachable 
 ---
 
 - <https://www.anthropic.com/threat-intelligence-report-september-2026>
+- <https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/>
 - <https://cdn.openai.com/threat-intelligence-reports/7d662b68-952f-4dfd-a2f2-fe55b041cc4a/disrupting-malicious-uses-of-ai-october-2025.pdf>
 - <https://www.anthropic.com/news/disrupting-AI-espionage>
 - <https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold>
