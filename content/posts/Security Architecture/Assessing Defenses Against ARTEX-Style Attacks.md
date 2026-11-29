@@ -7,7 +7,7 @@ tags = ['SecurityArchitecture', 'Technology', 'CyberSecurity', 'AI']
 mermaid = true
 +++
 
-{{< figure src="/posts/_images_files/art_deco/retro‑futuristic_art_deco_concept_city_pencil.png" title="Hunter" alt="City" width="City" >}}
+{{< figure src="/posts/_images_files/art_deco/retro‑futuristic_art_deco_concept_city_pencil.png" title="City" alt="City" width="auto" >}}
 
 An application server can sit behind a web application firewall, run endpoint protection and send logs to the SOC while still offering a short route into sensitive data. A configuration file exposes an application credential. The credential opens a secret store. An excessive permission allows changes to another workload. Every transition depends on a boundary that someone expected to hold.
 
