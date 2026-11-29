@@ -1,5 +1,5 @@
 +++
-title = 'DRAFT Enterprise Security Through Architectural Constraints'
+title = 'Enterprise Security Through Architectural Constraints'
 summary = '''TODO DRAFT'''
 date = 2026-07-01T08:00:00-00:00
 draft = false
