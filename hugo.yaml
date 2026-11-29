@@ -49,6 +49,9 @@ params:
     pre: <i class="fa fa-heart"></i>
     url: https://www.linkedin.com/in/adrianbiro/
     weight: 60
+  - name: CV
+    url: posts/credentials
+    weight: 70
   #- name: sk/cz
   #  url: "/SK-CZ/"
   #  weight: 60
